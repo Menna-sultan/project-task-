@@ -1,0 +1,30 @@
+
+@import "tailwindcss";
+
+
+:root {
+  --bg: #ffffff;
+  --surface: #DAECF6;
+  --text-primary: #0f1720;
+  --text-muted: #6b7280;
+  --accent: #5984c6;
+  --accent-contrast: #ffffff;
+  --border: #e6e9ee;
+  --shadow: 0 1px 3px rgba(2, 6, 23, 0.06);
+  --focus-ring: rgba(14, 165, 255, 0.3);
+  --section: #ffffff;
+
+  /* 🩵 Navbar - Light */
+  --nav-bg: #ffffff;
+  --nav-text: #334155; /* لون النص الافتراضي */
+  --nav-hover-color: #2563eb; /* أزرق أنيق عند الهوفر */
+  --nav-active-color: #5984c6; /* أزرق غامق للأكتف */
+  --nav-border: #e2e8f0;
+  --nav-hover-bg: transparent;
+
+  /* 🩵 Footer - Light */
+  --footer-bg: #5984c6; /* أزرق فاتح ناعم */
+  --footer-text: #ffffff;
+  --footer-link-hover: #0ea5ff;
+}
+
